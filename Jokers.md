@@ -1,4 +1,4 @@
-The following is a list of all Jokers and their functions added by Maximus, listed in order of rarity
+**The following is a list of all Jokers and their functions added by Maximus, listed in order of rarity**
 
 
 
