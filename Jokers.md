@@ -143,7 +143,7 @@
 ![poindexter](https://github.com/user-attachments/assets/021b05a6-9ded-4b23-8bad-2c85a7068930)
 
 ### Clown Car
-- Gains +4 Mult each time a Joker is added to hand
+- Gains +2 Mult each time a Joker is picked up
 > This gain is not retroactive to adding this Joker to your hand
 
 ![clowncar](https://github.com/user-attachments/assets/eab2f90e-c0f4-4c4c-9d0a-55aa2ded9192)
