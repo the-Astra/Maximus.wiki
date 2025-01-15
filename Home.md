@@ -1,6 +1,6 @@
 # Welcome to the Maximus wiki!
 
-Here you can find a list of all new features and their functions added by Maximus
+Here you can find a list of all new features and their functions added by Maximus. I am of the personal belief that going in blind leads to the best experience, but no shame in looking at what's going on first!
 
 ## [Jokers](https://github.com/the-Astra/Maximus/wiki/Jokers)
 - [Commons](https://github.com/the-Astra/Maximus/wiki/Jokers#common-jokers)
