@@ -55,7 +55,7 @@
 ![lazy](https://github.com/user-attachments/assets/dc774a87-0920-4477-ae23-871144029961)
 
 ### Monk
-- Gains +20 Chips for every shop exited without spending money
+- Gains +25 Chips for every shop exited without spending money
 
 ![monk](https://github.com/user-attachments/assets/a4802821-52f4-457b-a763-60e5a34ebd72)
 
@@ -73,7 +73,7 @@
 ![sleuth](https://github.com/user-attachments/assets/e31fd592-1e0e-4ec2-bd6c-db07c0fa503e)
 
 ### Salt Circle
-- Gains +15 Chips for every Spectral card used
+- Gains +30 Chips for every Spectral card used
 > This gain is retroactive to adding the Joker to hand
 
 ![saltcircle](https://github.com/user-attachments/assets/2ac71ebd-c0e7-468c-98af-71a885249a50)
@@ -218,7 +218,7 @@
 ![loaded_gun](https://github.com/user-attachments/assets/7900e51e-0faf-4fb6-802f-c0637ccec7b9)
 
 ### Coupon
-- 1 in 30 chance for shop Jokers to be free
+- 1 in 10 chance for shop Jokers to be free
 
 ![coupon](https://github.com/user-attachments/assets/a0a8d54d-2171-4517-948b-ab2bad9ec040)
 
@@ -245,10 +245,10 @@
 
 ![hedonist](https://github.com/user-attachments/assets/e0106382-9845-4eef-a59d-3c666bbc1643)
 
-### Zombie _**(THIS FUNCTIONALITY WILL CHANGE)**_
-- Copies one random Joker each round, turn that Joker into another Zombie at the end of the round
+### Zombie
+- Copies the effect of one random Joker each round, turns the target Joker into another Zombie at the end of the round
 > All Zombies will target the same card. The target rotates every round
-> Zombification can be prevented by selling the Zombie that made the copy before the round is over
+> Zombification can be prevented by selling all Zombies
 
 ![zombie](https://github.com/user-attachments/assets/171d03e9-70c6-46ea-a216-c1639512ebbe)
 
@@ -315,7 +315,7 @@
 ![combo_breaker](https://github.com/user-attachments/assets/8fbc5ff4-b5fd-4ad4-a7af-136771c048f6)
 
 ### Streaker
-- Gains +20 Chips and +8 Mult for each consecutive blind that was beaten in one hand
+- Gains +20 Chips and +5 Mult for each consecutive blind that was beaten in one hand
 - Resets if streak is broken
 
 ![streaker](https://github.com/user-attachments/assets/e46330ed-3168-47e6-bcf2-1adaf5b4e802)
@@ -327,6 +327,7 @@
 
 ### Chihuahua
 - Retriggers the least frequent rank in the deck once for each occurrence of that rank
+> Retriggers are capped at 10
 
 ![chihuahua](https://github.com/user-attachments/assets/6c906652-5813-458f-a156-c052196c47a7)
 
