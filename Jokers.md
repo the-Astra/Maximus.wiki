@@ -202,7 +202,7 @@
 ![jackpot](https://github.com/user-attachments/assets/1bd12b13-fdcf-4df4-a08f-1ae17eb2fad1)
 
 ### Soyjoke
-- 1X Mult, gains 1X Mult every time a previously owned Joker is reacquired
+- 1X Mult, gains 0.5X Mult every time a previously owned Joker is reacquired
 > This gain is retroactive to adding the Joker to hand
 
 ![soyjoker](https://github.com/user-attachments/assets/a1542949-0441-42cf-99fe-9af260f78d55)
