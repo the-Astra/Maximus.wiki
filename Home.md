@@ -7,3 +7,6 @@ Here you can find a list of all new features and their functions added by Maximu
 - [Uncommons](https://github.com/the-Astra/Maximus/wiki/Jokers#uncommon-jokers)
 - [Rares](https://github.com/the-Astra/Maximus/wiki/Jokers#rare-jokers)
 - [Legendaries](https://github.com/the-Astra/Maximus/wiki/Jokers#legendary-jokers)
+
+
+## [Vouchers](https://github.com/the-Astra/Maximus/wiki/Vouchers)
