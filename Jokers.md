@@ -99,7 +99,7 @@
 ### Minimalist
 - +90 Chips, -15 for every enhanced card in full deck
 
-![minimalist](https://github.com/user-attachments/assets/d044a1b6-7853-4221-b2a9-91b1195d0aa0)
+![minimalist](https://github.com/user-attachments/assets/9b60c483-c207-408c-9c25-111591b5aa59)
 > Art by myoo
 
 ### Endless Breadsticks
@@ -287,7 +287,7 @@
 > e.g. 6 6 5 5 will count as 4oaK
 
 ![fog](https://github.com/user-attachments/assets/3a709de3-607f-4a02-b90d-5e7312d8e445)
-> Art by anerdymous
+> Art by myoo
 
 
 ### Stone Thrower
@@ -295,7 +295,7 @@
 - Glass cards are guaranteed to break
 
 ![stone_thrower](https://github.com/user-attachments/assets/8cbf19be-169c-4d0c-8b1e-73a73bea7532)
-> Art by 
+> Art by anerdymous
 
 ## Rare Jokers
 
