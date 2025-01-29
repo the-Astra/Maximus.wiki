@@ -80,7 +80,7 @@
 
 ### Light Show
 - Cards with Mult or Bonus enhancements are retriggered
-> Must have a Mult or Bonus card in deck to appear in shop
+> Must have a Mult or Bonus card in deck to appear
 
 ![lightshow](https://github.com/user-attachments/assets/ca18b4fd-f472-4c91-9225-a64b1a8e2144)
 
@@ -130,6 +130,7 @@
 
 ### Hammer and Chisel
 - Stone cards regain their rank and suit
+> Must have a Stone card in deck to appear
 
 ![hammerandchisel](https://github.com/user-attachments/assets/6a04ccc4-5217-4e8c-a2c4-81be14bc073b)
 
@@ -158,6 +159,7 @@
 ### Poindexter
 - X1 Mult, gains X0.25 Mult for every scoring glass card that remains in tact
 - Mult resets to X1 if one breaks
+> Must have a Glass card in deck to appear
 
 ![poindexter](https://github.com/user-attachments/assets/021b05a6-9ded-4b23-8bad-2c85a7068930)
 
@@ -233,6 +235,7 @@
 
 ### Loaded Gun
 - Scored Steel Cards give X2 Mult
+> Must have a Steel card in deck to appear
 
 ![loaded_gun](https://github.com/user-attachments/assets/7900e51e-0faf-4fb6-802f-c0637ccec7b9)
 
@@ -249,6 +252,7 @@
 ### Don't Mind if I Do
 - This joker gains X0.25 Mult for every played card with a seal
 - Removes the seal on the card
+> Must have a card with a seal in deck to appear
 
 ![dontmindifido](https://github.com/user-attachments/assets/5f6bd0b2-79a6-4ad7-b0b5-a8727102f202)
 
@@ -293,6 +297,7 @@
 ### Stone Thrower
 - Gains +30 Chips for every scored Glass card
 - Glass cards are guaranteed to break
+> Must have a Glass card in deck to appear
 
 ![stone_thrower](https://github.com/user-attachments/assets/8cbf19be-169c-4d0c-8b1e-73a73bea7532)
 > Art by anerdymous
@@ -307,6 +312,7 @@
 ### Power Creep
 - Editions are twice as potent (e.g. Polychrome is X3 instead of X1.5)
 - Shop prices are doubled
+> Must have a card with a scoring edition in deck to appear
 
 ![powercreep](https://github.com/user-attachments/assets/882a6fb6-d0c8-4454-8e25-81b908609f0f)
 
@@ -333,7 +339,7 @@
 
 ### Coronation
 - If default Joker is in hand, one full ante without skipping, upgrade Joker to Joker+
-> Default Joker must be held in hand for Coronation to appear in shop
+> > Must have a default Joker in hand to appear
 
 ![coronation](https://github.com/user-attachments/assets/df138b19-59c5-48f0-bd08-1b0aa00947dd)
 
