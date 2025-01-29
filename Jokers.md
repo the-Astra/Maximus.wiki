@@ -339,7 +339,7 @@
 
 ### Coronation
 - If default Joker is in hand, one full ante without skipping, upgrade Joker to Joker+
-> > Must have a default Joker in hand to appear
+> Must have a default Joker in hand to appear
 
 ![coronation](https://github.com/user-attachments/assets/df138b19-59c5-48f0-bd08-1b0aa00947dd)
 
