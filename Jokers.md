@@ -90,6 +90,25 @@
 
 ![gofish](https://github.com/user-attachments/assets/4060cc7b-d145-40e4-b2ea-30bf0aa89a77)
 
+### Group Chat
+- Gains +2 Chips whenever another Joker scales
+
+![group_chat](https://github.com/user-attachments/assets/4a5e031f-aee7-49bb-bb62-8dfbe6aba8de)
+> Art by myoo
+
+### Minimalist
+- +90 Chips, -15 for every enhanced card in full deck
+
+![minimalist](https://github.com/user-attachments/assets/d044a1b6-7853-4221-b2a9-91b1195d0aa0)
+> Art by myoo
+
+### Endless Breadsticks
+- Gains +20 Chips every required number of cards discarded this round
+> Discard requirement increases every round
+
+![endless breadsticks](https://github.com/user-attachments/assets/4f1d3778-bbf7-41cf-b788-f0e65dbbfb86)
+> Art by myoo
+
 ## Uncommon Jokers
 
 ### Faded Joker
@@ -249,8 +268,34 @@
 - Copies the effect of one random Joker each round, turns the target Joker into another Zombie at the end of the round
 > All Zombies will target the same card. The target rotates every round
 > Zombification can be prevented by selling all Zombies
+> Will not target cards that are marked as incompatible with Blueprints
 
 ![zombie](https://github.com/user-attachments/assets/171d03e9-70c6-46ea-a216-c1639512ebbe)
+
+
+### Gravity
+- +5 Levels to all Poker Hands
+- -1 Level every round
+
+![gravity](https://github.com/user-attachments/assets/c54db7eb-606b-4b15-a1b3-b6eae578e80a)
+> Art by myoo
+
+
+### Fog
+- 4 of a Kinds contain Two Pairs
+- Two pairs with a 1-rank difference count as Four of a Kinds
+> e.g. 6 6 5 5 will count as 4oaK
+
+![fog](https://github.com/user-attachments/assets/3a709de3-607f-4a02-b90d-5e7312d8e445)
+> Art by anerdymous
+
+
+### Stone Thrower
+- Gains +30 Chips for every scored Glass card
+- Glass cards are guaranteed to break
+
+![stone_thrower](https://github.com/user-attachments/assets/8cbf19be-169c-4d0c-8b1e-73a73bea7532)
+> Art by 
 
 ## Rare Jokers
 
@@ -330,6 +375,20 @@
 > Retriggers are capped at 10
 
 ![chihuahua](https://github.com/user-attachments/assets/6c906652-5813-458f-a156-c052196c47a7)
+
+### Bootleg
+- Copies the effect of the most recently purchased Joker
+> Will not copy cards that are marked as incompatible with Blueprint
+
+![bootleg](https://github.com/user-attachments/assets/c7f95030-77a7-45bf-8b36-ee781553b5c1)
+> Art by myoo
+
+### Glass Cannon
+- All Joker XMult is retriggered
+- Shatters if blind isn't beaten in 2 hands
+
+![glass_cannon](https://github.com/user-attachments/assets/0aea14f4-f897-4e5b-9f48-59d94d9d9330)
+> Art by myoo
 
 ## Legendary Jokers
 
