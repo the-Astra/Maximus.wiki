@@ -23,16 +23,19 @@
 ## Upgraded Vouchers
 
 ### Warp Drive
+> Upgrade of Launch Code
 - +1 Ante, +2 Hands and +2 Discards per round
 
 
 
 ### Executive Voucher
+> Upgrade of Party Voucher
 - Suit-changing tarots in your consumable area give X1 Mult plus x0.2 Mult for each played card matching its suit
 
 
 
 ### Guardian Voucher
+> Upgrade of Insurance Voucher
 - Spectral Cards that destroy Jokers (Ankh, Hex) will no longer do so
 
 
