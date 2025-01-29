@@ -9,7 +9,7 @@
 
 
 
-### Party Voucher
+### Outfitter
 - Suit-changing tarots of the most numerous suit in your hand will always show up in Arcana Packs
 
 
@@ -28,14 +28,14 @@
 
 
 
-### Executive Voucher
-> Upgrade of Party Voucher
+### Gala
+> Upgrade of Outfitter
 - Suit-changing tarots in your consumable area give X1 Mult plus x0.2 Mult for each played card matching its suit
 
 
 
 ### Guardian
-> Upgrade of Insurance Voucher
+> Upgrade of Insurance
 - Spectral Cards that destroy Jokers (Ankh, Hex) will no longer do so
 
 
