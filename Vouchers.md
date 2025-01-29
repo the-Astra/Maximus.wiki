@@ -14,7 +14,7 @@
 
 
 
-### Insurance Voucher
+### Insurance
 - Spectral Cards that destroy Jokers (Ankh, Hex) now have a 1 in 2 chance to destroy each remaining joker
 
 
@@ -34,7 +34,7 @@
 
 
 
-### Guardian Voucher
+### Guardian
 > Upgrade of Insurance Voucher
 - Spectral Cards that destroy Jokers (Ankh, Hex) will no longer do so
 
