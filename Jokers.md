@@ -398,6 +398,14 @@
 
 ## Legendary Jokers
 
+### Four Course Meal
+- For the next 4 hands, give +150 Chips, +30 Mult, X3 Mult, and $10 respectively
+- Destroys itself after the fourth hand
+
+![four_course_meal](https://github.com/user-attachments/assets/69e13d84-2318-475e-b741-6559d107ca5a)
+
+## Legendary Jokers
+
 ### Ledger
 - Every ante, one random held Joker becomes negative
 
