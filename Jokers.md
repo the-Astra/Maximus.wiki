@@ -303,7 +303,7 @@
 > Art by anerdymous
 
 
-### Fog
+### Memory Game
 - If played hand is a Pair, convert the first scoring card into the second scoring card
 
 ![memory_game](https://github.com/user-attachments/assets/8fea6f8c-faf7-446e-bba7-2817c7a5c17e)
