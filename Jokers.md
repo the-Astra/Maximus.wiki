@@ -302,6 +302,14 @@
 ![stone_thrower](https://github.com/user-attachments/assets/8cbf19be-169c-4d0c-8b1e-73a73bea7532)
 > Art by anerdymous
 
+
+### Fog
+- If played hand is a Pair, convert the first scoring card into the second scoring card
+
+![memory_game](https://github.com/user-attachments/assets/8fea6f8c-faf7-446e-bba7-2817c7a5c17e)
+
+> Art by myoo
+
 ## Rare Jokers
 
 ### Astigmatism
