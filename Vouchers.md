@@ -30,13 +30,13 @@
 
 
 ### Best Dressed
-> Upgrade of Outfitter
+> Upgrade of Sharp Suit
 - Suit-changing tarots in your consumable area give X1 Mult plus x0.2 Mult for each played card matching its suit
 
 ![best_dressed](https://github.com/user-attachments/assets/6257b306-b7fd-422c-b1a7-d2d119dfd9c9)
 
 ### Guardian
-> Upgrade of Insurance
+> Upgrade of Shield
 - Spectral Cards that destroy Jokers (Ankh, Hex) will no longer do so
 
 ![guardian](https://github.com/user-attachments/assets/4a697b6a-81e0-4689-8882-f9adbad088e0)
