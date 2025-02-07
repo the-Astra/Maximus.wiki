@@ -20,6 +20,7 @@
 - Upgrades Six of a Kind by one level
 - Each level adds +4 mult and +40 chips
 > Six of a Kind must be unlocked to appear
+
 > Must be playing on Sixth Finger Deck to appear
 
 ![pegasi](https://github.com/user-attachments/assets/91aaefff-1ee9-446f-8242-3ec239f7e804)
@@ -50,6 +51,7 @@
 - Upgrades Flush Three Pair by one level
 - Each level adds +3 mult and +30 chips
 > Must have Flush Three Pair unlocked to appear
+
 > Must be playing on Sixth Finger Deck to appear
 
 ![gliese](https://github.com/user-attachments/assets/35e7eaac-14b1-4abb-89db-e17967e78c10)
@@ -58,6 +60,7 @@
 - Upgrades Flush Double Triple by one level
 - Each level adds +4 mult and +50 chips
 > Must have Flush Double Triple unlocked to appear
+
 > Must be playing on Sixth Finger Deck to appear
 
 ![cancri](https://github.com/user-attachments/assets/6190fc5a-87ec-4aac-8beb-20bcb1938eb3)
@@ -74,6 +77,7 @@
 - Upgrades Flush Party by one level
 - Each level adds +4 mult and +50 chips
 > Must have Flush Party unlocked to appear
+
 > Must be playing on Sixth Finger Deck to appear
 
 ![phobetor](https://github.com/user-attachments/assets/4c45fa89-2d4a-4f53-b5b0-6e8097706f7e)
@@ -82,6 +86,7 @@
 - Upgrades Flush Six by one level
 - Each level adds +5 mult and +50 chips
 > Must have Flush Six unlocked to appear
+
 > Must be playing on Sixth Finger Deck to appear
 
 ![microscopii](https://github.com/user-attachments/assets/b600672f-8257-452c-b5ab-8522d63cb40a)
