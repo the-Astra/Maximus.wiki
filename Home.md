@@ -12,3 +12,10 @@ Here you can find a list of all new features and their functions added by Maximu
 ## [Vouchers](https://github.com/the-Astra/Maximus/wiki/Vouchers)
 - [Base](https://github.com/the-Astra/Maximus/wiki/Vouchers#base-vouchers)
 - [Upgraded](https://github.com/the-Astra/Maximus/wiki/Vouchers#upgraded-vouchers)
+
+
+## [Decks](https://github.com/the-Astra/Maximus/wiki/Decks)
+
+
+## [Consumables](https://github.com/the-Astra/Maximus/wiki/Comsumables)
+- [Base](https://github.com/the-Astra/Maximus/wiki/Consumables#planet-cards)
