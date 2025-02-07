@@ -89,4 +89,4 @@
 
 > Must be playing on Sixth Finger Deck to appear
 
-![microscopii](https://github.com/user-attachments/assets/b600672f-8257-452c-b5ab-8522d63cb40a)
+![kepler](https://github.com/user-attachments/assets/98a35829-13f6-49a1-adb2-f88ef7c8bfb3)
