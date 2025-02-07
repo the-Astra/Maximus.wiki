@@ -5,7 +5,7 @@
 ## Common Jokers
 
 ### Harmony
-- +16 Mult if played hand contains an Ace and a 2
+- +16 Mult if played hand contains an 3 unique ranks
 
 ![harmony](https://github.com/user-attachments/assets/400c2558-d427-460f-97dc-ddecc00be006)
 
@@ -108,6 +108,11 @@
 
 ![endless breadsticks](https://github.com/user-attachments/assets/4f1d3778-bbf7-41cf-b788-f0e65dbbfb86)
 > Art by myoo
+
+### Hype Man
+- Gives $1 every time a card is enhanced
+
+![hypeman](https://github.com/user-attachments/assets/fb7ca35e-f766-452c-aa55-7914566ae49c)
 
 ## Uncommon Jokers
 
@@ -276,14 +281,12 @@
 
 ![zombie](https://github.com/user-attachments/assets/171d03e9-70c6-46ea-a216-c1639512ebbe)
 
-
 ### Gravity
 - +5 Levels to all Poker Hands
 - -1 Level every round
 
 ![gravity](https://github.com/user-attachments/assets/c54db7eb-606b-4b15-a1b3-b6eae578e80a)
 > Art by myoo
-
 
 ### Fog
 - 4 of a Kinds contain Two Pairs
@@ -293,7 +296,6 @@
 ![fog](https://github.com/user-attachments/assets/3a709de3-607f-4a02-b90d-5e7312d8e445)
 > Art by myoo
 
-
 ### Stone Thrower
 - Gains +30 Chips for every scored Glass card
 - Glass cards are guaranteed to break
@@ -302,13 +304,22 @@
 ![stone_thrower](https://github.com/user-attachments/assets/8cbf19be-169c-4d0c-8b1e-73a73bea7532)
 > Art by anerdymous
 
-
 ### Memory Game
 - If played hand is a Pair, convert the first scoring card into the second scoring card
 
 ![memory_game](https://github.com/user-attachments/assets/8fea6f8c-faf7-446e-bba7-2817c7a5c17e)
 
 > Art by myoo
+
+### First Aid Kit
+- +2 Hands and +2 Discards for current round when sold
+
+![first_aid_kit](https://github.com/user-attachments/assets/1f996109-c57e-4f16-8a6e-751f8a884dc9)
+
+### Rock Slide
+- If played hand is 5 Stone Cards, add 5 more Stone Cards to the deck
+
+![rock_slide](https://github.com/user-attachments/assets/734cf637-4054-4afe-a27c-6c20700813f5)
 
 ## Rare Jokers
 
