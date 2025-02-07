@@ -18,4 +18,4 @@ Here you can find a list of all new features and their functions added by Maximu
 
 
 ## [Consumables](https://github.com/the-Astra/Maximus/wiki/Consumables)
-- [Base](https://github.com/the-Astra/Maximus/wiki/Consumables#planet-cards)
+- [Planet Cards](https://github.com/the-Astra/Maximus/wiki/Consumables#planet-cards)
