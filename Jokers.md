@@ -415,8 +415,6 @@
 ![glass_cannon](https://github.com/user-attachments/assets/0aea14f4-f897-4e5b-9f48-59d94d9d9330)
 > Art by myoo
 
-## Legendary Jokers
-
 ### Four Course Meal
 - For the next 4 hands, give +150 Chips, +30 Mult, X3 Mult, and $10 respectively
 - Destroys itself after the fourth hand
